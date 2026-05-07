@@ -1,0 +1,14 @@
+fastapi>=0.104.1
+uvicorn>=0.24.0
+langchain>=0.1.0
+langchain-openai>=0.0.2
+langserve>=0.0.30
+sse_starlette>=1.8.2
+pydantic>=2.5.2
+gradio>=4.12.0
+chromadb>=0.4.21
+PyMuPDF>=1.23.8
+python-docx>=1.1.0
+python-multipart>=0.0.6
+python-dotenv>=1.0.0
+tiktoken>=0.5.2
